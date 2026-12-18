@@ -21,6 +21,14 @@
   @endverbatim
 
 
+### 18-December-2026 ###
+=========================
+  + Write the colour description in the SPS VUI
+     in \inc\h264encapi.h
+     in \source\h264\H264EncApi.c
+     in \source\h264\H264SequenceParameterSet.c
+     in \source\h264\H264SequenceParameterSet.h
+
 ### 09-April-2026 ###
 =========================
   + Fix incompatible pointer type
